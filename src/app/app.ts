@@ -1,17 +1,18 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { TodoItem } from './todo-item/todo-item';
 interface Todo {
 id: number;
 text: string;
 completed: boolean;
 }
 @Component({
-selector: 'app-root',
-standalone: true,
-imports: [CommonModule, FormsModule],
-templateUrl: './app.html',
-styleUrl: './app.css'
+  selector: 'app-root',
+  standalone: true,
+  imports: [CommonModule, FormsModule, TodoItem],
+  templateUrl: './app.html',
+  styleUrl: './app.css'
 })
 export class App {
 title = 'TODO List Angular';
